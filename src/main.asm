@@ -1,0 +1,23 @@
+[org 0x0100]
+jmp start
+
+%include "constants.asm"
+%include "data.asm"
+%include "tables.asm"
+%include "art.asm"
+%include "level.asm"
+%include "main.asm"
+%include "video.asm"
+%include "map.asm"
+%include "sprites.asm"
+%include "framebuf.asm"
+%include "camera.asm"
+%include "keyboard.asm"
+%include "timer.asm"
+%include "hero.asm"
+%include "collision.asm"
+%include "enemies.asm"
+%include "blocks.asm"
+%include "hud.asm"
+%include "states.asm"
+%include "lifecycle.asm"
