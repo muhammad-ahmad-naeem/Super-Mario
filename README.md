@@ -151,7 +151,7 @@ build.bat            build script
 
 ## 👥 Team
 
-**Group #XX** · Section CS 3A
+**Group Project** · Section BAI 3A , 3B
 
 | Member | Roll number | Modules |
 |---|---|---|
