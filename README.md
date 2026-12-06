@@ -156,8 +156,8 @@ build.bat            build script
 | Member | Roll number | Modules |
 |---|---|---|
 | Muhammad Ahmad Naeem | 25F-0064 | 1, 2, 3, 4, 5 |
-| Muhammad Hamza | 25F-XXXX | 6, 7, 8, 9, 10 |
-| Mujassim | 25F-XXXX | 11, 12, 13, 14, 15 |
+| Muhammad Hamza | 25F-0054 | 6, 7, 8, 9, 10 |
+| Mujasim Amir | 25F-0111 | 11, 12, 13, 14, 15 |
 
 The game was written and debugged together in group sessions. Later we split the single source file into one file per module, and each member moved, tested and documented their modules.
 
